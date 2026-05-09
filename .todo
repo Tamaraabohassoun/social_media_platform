@@ -1,0 +1,44 @@
+1)Post /api/users
+Register a new user . Validate that username and email are unique
+
+2)Get /api/users/:id
+Get a single user's profile by thier ID 
+
+3)Put /api/users/:id
+Update a user's bio or age
+
+4)Delete /api/users/:id
+Delete a user account
+
+5)Post /api/posts
+Create a new post.Reruire userId and body in the request body
+
+6)Get /api/posts/:id
+Get a single post by its ID 
+
+7)Put /api/posts/:id
+Update post body or toggle isPublic
+
+8)Delete /api/posts/:id
+Delete a post
+
+9)Get /api/users/:id/posts
+Get all posts by a specific user .Only return public posts unless it's the themselves
+
+10)Post /api/posts/:postId/comments
+Add a comments to a post.require userId and comment fields
+
+11)Get /api/posts/:postId/comments
+Get all comments on a post,populated with the commenters username
+
+12)Deleted /api/comments/:id
+Delete a comment.Only the comment owner can delete it
+
+13)Post /api/posts/:postId/like
+Like a post.Prevent the same user from liking a post twice(return an error or toggle)
+
+14)Delete /api/posts/:postId/like
+Unlike a post .Remove the like document for this user + post combination
+
+15)Get /api/posts/:postId/likes
+Get the total like count and a list of users who liked the post
